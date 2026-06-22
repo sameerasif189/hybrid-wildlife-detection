@@ -1,0 +1,33 @@
+# Trained model checkpoints (re-train from the notebook)
+*.pth
+*.pt
+*.safetensors
+*.bin
+hybrid_wildlife_model/
+hybrid_model_epoch_*.pth
+
+# Extracted dataset (download separately, see README.md)
+missouri_dataset_gpu/
+*.zip
+
+# Generated plots and reports
+*.png
+training_plan.json
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.swp
+*.swo
